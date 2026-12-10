@@ -1,0 +1,9 @@
+# The Funniest One-Line Excuse for Being Late
+
+[![make.fun](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010.svg)](https://make.fun/competitions/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010)
+[![rank](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010/ASEP9929/makefun-funniest-oneline-excuse-01/rank.svg)](https://make.fun/competitions/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010)
+[![reward](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010/ASEP9929/makefun-funniest-oneline-excuse-01/reward.svg)](https://make.fun/competitions/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010)
+
+Entry for the [make.fun bounty "The Funniest One-Line Excuse for Being Late"](https://make.fun/competitions/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010).
+
+`main.ts` writes exactly one line — the funniest excuse for being late — to `/output/entry.txt`.
